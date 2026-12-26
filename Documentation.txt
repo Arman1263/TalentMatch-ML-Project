@@ -93,3 +93,25 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmMDNhMjJmYS0zZDg5LTRhODQtYTY0MS1
   "email": "utkarshshinde01@gmail.com",
   "password": "Utkarsh@9556"
 }
+
+## run commands -->
+
+# for docker
+docker compose up --build 
+
+cd backend
+uvicorn app.main:app --reload
+cd frontend
+npm run dev
+
+http://localhost:5174/register
+http://localhost:5174/login
+
+
+candidate --
+manishkamble01@gmail.com
+Manish@9556
+
+recruiter --
+armanshikalgar01@gmail.com
+Arman@9556
